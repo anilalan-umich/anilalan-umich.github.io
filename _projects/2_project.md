@@ -23,4 +23,4 @@ In collaboration with **Navistar, Inc.**, we designed and experimentally validat
 - Input-to-state safe CBFs providing formal robustness guarantees
 - Hardware validation on a Class-8 truck platoon on public highways
 
-**Related publications:** {% cite alan2023cbf_iss alan2023disturbance alan2022safe alan2023integrating %}
+**Related publications:** {% cite alan2023cbf_iss alan2023disturbance alan2022safe alan2023parameterized vanwijk2024uncertainty %}

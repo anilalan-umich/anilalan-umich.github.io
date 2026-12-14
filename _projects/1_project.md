@@ -11,4 +11,4 @@ This project is part of the ERC Advanced Grant **CLariNet** (Control Paradigm fo
 
 I worked on developing **optimization-based safety-critical control frameworks** with formal constraint-satisfaction guarantees. I also supervised two PhD students within this project.
 
-**Related publications:** {% cite he2024predictive liu2024robust alan2026uniform %}
+**Related publications:** {% cite alan2026uniform he2024predictive liu2024robust liu2026approximate liu2026neuromorphic liu2026asynchronous %}
