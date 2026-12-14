@@ -9,7 +9,7 @@ related_publications: false
 
 [**AIGGREGATE**](https://aiggregate.eu/) (AI for Collective and Resilient Automated Driving) is a Horizon Europe research and innovation project on Cooperative, Connected and Automated Mobility (CCAM). It develops a framework for resilient, hybrid and trustworthy AI that supports collective awareness and decision-making in connected and automated mobility, combining AI with vehicle and infrastructure (V2X) data to build shared situational awareness. The consortium brings together industry, research institutes and universities across Europe, including TU Eindhoven.
 
-At TU Eindhoven, I work within **Task 4.4: traffic-level control to improve safety and performance**, and I oversee the progress of Work Package 4.
+At TU Eindhoven, I work within **Task 4.4: traffic-level control to improve safety and performance**.
 
 **Traffic-level control for urban intersections.** My work targets the *Traffic Management* use case, where automated vehicles meet everyday urban traffic. One example is a left-turn bay in which turning vehicles are predominantly automated and accept gaps conservatively: when the opposing through traffic rarely offers a safe gap, the bay fills up, spills back, and blocks through traffic, even though the intersection nominally has capacity left. I design a **mobility-level controller** that prevents this kind of gridlock by:
 
