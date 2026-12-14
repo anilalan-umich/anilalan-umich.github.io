@@ -15,3 +15,6 @@ node_modules/
 output/playwright/
 test-results/
 vendor
+
+# local source figures (PDFs), converted copies live in assets/img/projects
+figures/
