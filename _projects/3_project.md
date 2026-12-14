@@ -23,4 +23,4 @@ This project addressed the joint problem of safety and energy efficiency for con
 - Demonstrated fuel savings while maintaining safety guarantees on highway driving
 - Experimental validation on a Class-8 truck in collaboration with Navistar, Inc.
 
-**Related publications:** {% cite alan2023integrating alan2023cbf_iss alan2022safe %}
+**Related publications:** {% cite alan2023integrating he2020improving %}

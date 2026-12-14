@@ -9,10 +9,6 @@ related_publications: true
 
 This project is part of the ERC Advanced Grant **CLariNet** (Control Paradigm for Large-Scale Hybrid Systems), led by Prof. Bart De Schutter at TU Delft. The project targets scalable control methods for large-scale hybrid dynamical systems with formal guarantees.
 
-My contributions focused on developing **optimization-based safety-critical control frameworks** with formal constraint-satisfaction guarantees. I also supervised two PhD students within this project.
-
-- Scalable control barrier function formulations for hybrid and nonsmooth systems
-- Predictive CBF schemes for discrete-time systems
-- Supervision of PhD students Kanghui He and Changrui Liu
+I worked on developing **optimization-based safety-critical control frameworks** with formal constraint-satisfaction guarantees. I also supervised two PhD students within this project.
 
 **Related publications:** {% cite he2024predictive liu2024robust alan2026uniform %}

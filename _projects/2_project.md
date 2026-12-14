@@ -7,7 +7,7 @@ category: work
 related_publications: true
 ---
 
-In collaboration with **Navistar, Inc.**, we designed and experimentally validated safety-critical controllers for heavy-duty automated trucks operating on public highways (estimated TRL 5–6). The project focused on improving the robustness of Control Barrier Function (CBF)-based controllers against real-world uncertainties such as sensor noise, communication delays, and aerodynamic disturbances.
+In collaboration with **Navistar, Inc.**, we designed and experimentally validated safety-critical controllers for heavy-duty automated trucks operating on public highways. The project focused on improving the robustness of Control Barrier Function (CBF)-based controllers against real-world uncertainties such as sensor noise, communication delays, and aerodynamic disturbances.
 
 <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; max-width:640px; margin: 1.5rem 0;">
   <iframe style="position:absolute; top:0; left:0; width:100%; height:100%;"
