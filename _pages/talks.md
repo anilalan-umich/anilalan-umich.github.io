@@ -27,10 +27,6 @@ nav_order: 4
       <td style="color:#888;">2021</td>
       <td><strong>Session co-chair</strong>, International Symposium on Transportation Data and Modeling</td>
     </tr>
-    <tr>
-      <td style="color:#888;">Reviewer</td>
-      <td>Automatica; IEEE Transactions on Automatic Control; IEEE Transactions on Control Systems Technology; IEEE Control Systems Letters; Journal of Dynamic Systems, Measurement and Control; Journal of Computational and Nonlinear Dynamics; Transportation Research; and others</td>
-    </tr>
   </tbody>
 </table>
 
