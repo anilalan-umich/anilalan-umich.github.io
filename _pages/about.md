@@ -33,7 +33,7 @@ latest_posts:
 
 I am a Postdoctoral Researcher in the [Control Systems Group](https://www.tue.nl/en/research/research-groups/control-systems), Department of Electrical Engineering, Eindhoven University of Technology (TU/e), where I am part of the [Autonomous Motion Control Lab](https://www.tue.nl/en/research/research-groups/control-systems/autonomous-motion-control-lab). Previously, I was a Postdoctoral Researcher at the Delft Center for Systems and Control (DCSC), TU Delft (2024–2026), working with [Prof. Bart De Schutter](https://www.tudelft.nl/staff/b.deschutter/) on the ERC Advanced Grant project [CLariNet](https://www.tudelft.nl/en/innovatie-impact/project-cases/projects-2023/clarinet).
 
-My research focuses on **scalable control of large populations of interacting agents** towards the satisfaction of macro-level specifications, with application to **traffic control**. My background is in **safety-critical control at the agent level**, with application to connected autonomous trucks.
+My background is in **safety-critical control at the agent level**, with application to connected autonomous trucks. My research focuses on **scalable control of large populations of interacting agents** towards the satisfaction of macro-level specifications, with application to **traffic control**.
 
 At TU/e, I work on the Horizon Europe project [AIGGREGATE](https://aiggregate.eu/) (AI for Collective and Resilient Automated Driving), where I develop [traffic-level control to improve safety and performance](/projects/aiggregate/) in mixed urban traffic with connected and automated vehicles, and oversee the progress of Work Package 4.
 
