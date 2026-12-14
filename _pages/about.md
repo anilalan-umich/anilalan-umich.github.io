@@ -33,7 +33,7 @@ latest_posts:
 
 I am a Postdoctoral Researcher in the [Control Systems Group](https://www.tue.nl/en/research/research-groups/control-systems), Department of Electrical Engineering, Eindhoven University of Technology (TU/e), where I am part of the [Autonomous Motion Control Lab](https://www.tue.nl/en/research/research-groups/control-systems/autonomous-motion-control-lab). Previously, I was a Postdoctoral Researcher at the Delft Center for Systems and Control (DCSC), TU Delft (2024–2026), working with [Prof. Bart De Schutter](https://www.tudelft.nl/staff/b.deschutter/) on the ERC Advanced Grant project [CLariNet](https://www.tudelft.nl/en/innovatie-impact/project-cases/projects-2023/clarinet).
 
-My research develops **provably safe controllers** for autonomous systems operating under real-world uncertainties. I specialize in **Control Barrier Functions (CBFs)**. A defining aspect of my work is experimental validation: [theoretical safety guarantees are tested in closed environment](https://youtu.be/QX1f45XKJgg?si=EN9DB9RhkdGKa8Lv), [integration with energy-optimal controllers are validated on highway](https://youtu.be/yBbQW2Bi_5g?si=dGRqKfbbaBgMCu6w) using a connected and automated heavy-duty truck in collaboration with Navistar, Inc.
+My research focuses on **scalable control of large populations of interacting agents** towards the satisfaction of macro-level specifications, with application to **traffic control**. My background is in **safety-critical control at the agent level**, with application to connected autonomous trucks.
 
 I serve on the **Conference Editorial Board of ECC 2027** and am co-organizing an invited session on *Scalable Safety Guarantees for Multi-Agent Systems* for ECC 2027.
 
