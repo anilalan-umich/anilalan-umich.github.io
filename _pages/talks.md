@@ -30,14 +30,6 @@ nav_order: 4
   </tbody>
 </table>
 
-<h2>Conference Presentations</h2>
-
-<div class="talk-entry" style="margin-bottom: 2.5rem;">
-  <h4>European Control Conference (ECC 2026) <span style="font-weight:normal; color:#888;">(July 2026)</span></h4>
-  <p><em>Uniform Feasibility for Smoothed Backup Control Barrier Functions</em><br>
-  Reykjavik, Iceland</p>
-</div>
-
 <h2>Invited Seminars</h2>
 
 <div class="talk-entry" style="margin-bottom: 2.5rem;">

@@ -72,7 +72,7 @@ nav_order: 5
     <tr>
       <td style="color:#888;">2024–2026</td>
       <td><strong>Changrui Liu</strong>, TU Delft<br>
-      Developing a modular adaptive CBF scheme for discrete-time systems <em>[ERC CLariNet]</em></td>
+      Characterizing robust adaptive CBF schemes in discrete-time systems <em>[ERC CLariNet]</em></td>
     </tr>
   </tbody>
 </table>
