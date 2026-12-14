@@ -41,6 +41,10 @@ I received my Ph.D. in Mechanical Engineering from the University of Michigan in
 
 ## Selected Projects
 
+<style>
+  .card img.card-img-top[src*="aiggregate_leftturn"] { width: 75% !important; display: block; margin: 0.75rem auto 0; }
+</style>
+
 {% assign sorted_projects = site.projects | sort: "importance" %}
 <div class="projects">
   <div class="container">

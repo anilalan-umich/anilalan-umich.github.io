@@ -9,6 +9,9 @@ horizontal: false
 ---
 
 <!-- pages/projects.md -->
+<style>
+  .card img.card-img-top[src*="aiggregate_leftturn"] { width: 75% !important; display: block; margin: 0.75rem auto 0; }
+</style>
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}
   <!-- Display categorized projects -->

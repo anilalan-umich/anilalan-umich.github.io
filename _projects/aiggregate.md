@@ -12,9 +12,9 @@ related_publications: false
 
 I work on designing traffic-level decision-making solutions for improving the safety and performance.
 
-<figure style="margin: 1.5rem 0;">
+<figure style="width:50%; margin: 1.5rem auto;">
   <img src="{{ '/assets/img/projects/aiggregate_leftturn.png' | relative_url }}" alt="Left-turn gap control: field control creates a gap for a turning vehicle; space-time diagram of a gap barrier filter (CBF)" class="img-fluid rounded z-depth-1" style="width:100%;">
-  <figcaption style="font-size:0.9em; color:#666; margin-top:0.5rem;">Traffic-level control for a left turn: field control on the opposing lane creates the gap a turning vehicle needs (left); vehicle trajectories under a gap barrier filter (CBF), with gaps opening on request at the turn point (right).</figcaption>
+  <figcaption style="font-size:0.9em; color:#666; margin-top:0.5rem; text-align:center;">Traffic-level control for a left turn: field control on the opposing lane creates the gap a turning vehicle needs (left); vehicle trajectories under a gap barrier filter (CBF), with gaps opening on request at the turn point (right).</figcaption>
 </figure>
 
 <p style="font-size:0.85em; color:#888; margin-top:2rem;">
