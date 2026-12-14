@@ -2,7 +2,7 @@
 layout: page
 title: Safety-Critical Control for Automated Trucks
 description: Robust safety-critical controllers experimentally validated on highway-driving heavy-duty trucks · Navistar, Inc. (2021–2022)
-importance: 2
+importance: 3
 category: work
 related_publications: true
 ---

@@ -2,7 +2,7 @@
 layout: page
 title: Integrating Safe and Energy-Optimal Control for Trucks
 description: Merging safety-critical control with energy optimization, demonstrated on highway · Navistar, Inc. (2019–2022)
-importance: 3
+importance: 4
 category: work
 related_publications: true
 ---

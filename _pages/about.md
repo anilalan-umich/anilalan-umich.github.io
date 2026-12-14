@@ -35,6 +35,8 @@ I am a Postdoctoral Researcher in the [Control Systems Group](https://www.tue.nl
 
 My research focuses on **scalable control of large populations of interacting agents** towards the satisfaction of macro-level specifications, with application to **traffic control**. My background is in **safety-critical control at the agent level**, with application to connected autonomous trucks.
 
+At TU/e, I work on the Horizon Europe project [AIGGREGATE](https://aiggregate.eu/) (AI for Collective and Resilient Automated Driving), where I develop [traffic-level control to improve safety and performance](/projects/aiggregate/) in mixed urban traffic with connected and automated vehicles, and oversee the progress of Work Package 4.
+
 I serve on the **Conference Editorial Board of ECC 2027** and am co-organizing an invited session on *Scalable Safety Guarantees for Multi-Agent Systems* for ECC 2027.
 
 I received my Ph.D. in Mechanical Engineering from the University of Michigan in 2024, advised by [Prof. Gábor Orosz](https://public.websites.umich.edu/~orosz/), and was recognized with the **Prof. Pierre T. Kabamba Award** (2025), a **Rackham Predoctoral Fellowship** (2023), and the **Best Student Paper Award** by ASME (Dynamic Systems and Controls Division) at ACC 2023. I hold an M.Sc. from Bilkent University (2017) and a B.Sc. from the Middle East Technical University (2013).

@@ -2,7 +2,7 @@
 layout: page
 title: Energy-Critical Control of Vehicles
 description: Power-limiting strategy with adaptive environment-based adjustment · Allison Transmission, Inc. (2023)
-importance: 4
+importance: 5
 category: work
 related_publications: true
 ---

@@ -2,7 +2,7 @@
 layout: page
 title: CLariNet
 description: Control Paradigm for Large-Scale Hybrid Systems · ERC Advanced Grant (2024–2026)
-importance: 1
+importance: 2
 category: work
 related_publications: true
 ---

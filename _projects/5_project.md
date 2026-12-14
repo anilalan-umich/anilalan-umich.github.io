@@ -2,7 +2,7 @@
 layout: page
 title: Pressure Control for Throttleable Ducted Rockets
 description: Adaptive pressure control resistant to time delay, experimentally validated · Roketsan, Inc. (2014–2017)
-importance: 5
+importance: 6
 category: work
 related_publications: true
 ---
