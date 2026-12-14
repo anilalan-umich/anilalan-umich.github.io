@@ -19,7 +19,6 @@ In collaboration with **Allison Transmission, Inc.**, this project developed an 
   </iframe>
 </div>
 
-**Key contributions:**
 - Introduced the concept of energy-critical control using CBFs
 - Designed a power-limiting strategy with adaptive adjustment from environment
 - Simulation-based validation (estimated TRL 2–3)

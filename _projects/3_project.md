@@ -19,7 +19,6 @@ This project addressed the joint problem of safety and energy efficiency for con
   </iframe>
 </div>
 
-**Key contributions:**
 - Combined CBF-based safety constraints with energy-optimal control objectives
 - Demonstrated fuel savings while maintaining safety guarantees on highway driving
 - Experimental validation on a Class-8 truck in collaboration with Navistar, Inc.

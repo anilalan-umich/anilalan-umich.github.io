@@ -19,7 +19,6 @@ In collaboration with **Navistar, Inc.**, we designed and experimentally validat
   </iframe>
 </div>
 
-**Key contributions:**
 - Disturbance observer-based CBFs to compensate dynamic uncertainties in real time
 - Input-to-state safe CBFs providing formal robustness guarantees
 - Hardware validation on a Class-8 truck platoon on public highways

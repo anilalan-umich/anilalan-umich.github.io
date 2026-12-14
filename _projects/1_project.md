@@ -11,7 +11,6 @@ This project is part of the ERC Advanced Grant **CLariNet** (Control Paradigm fo
 
 My contributions focused on developing **optimization-based safety-critical control frameworks** with formal constraint-satisfaction guarantees. I also supervised two PhD students within this project.
 
-**Key contributions:**
 - Scalable control barrier function formulations for hybrid and nonsmooth systems
 - Predictive CBF schemes for discrete-time systems
 - Supervision of PhD students Kanghui He and Changrui Liu
