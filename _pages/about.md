@@ -35,7 +35,7 @@ I am a Postdoctoral Researcher in the [Control Systems Group](https://www.tue.nl
 
 My background is in **safety-critical control at the agent level**, with application to connected autonomous trucks. My research focuses on **scalable control of large populations of interacting agents** towards the satisfaction of macro-level specifications, with application to **traffic control**.
 
-At TU/e, I work on the Horizon Europe project [AIGGREGATE](https://aiggregate.eu/) (AI for Collective and Resilient Automated Driving), where I develop [traffic-level control to improve safety and performance](/projects/aiggregate/) in mixed urban traffic with connected and automated vehicles, and oversee the progress of Work Package 4.
+At TU/e, I work on the Horizon Europe project [AIGGREGATE](https://aiggregate.eu/) (AI for Collective and Resilient Automated Driving), where I develop [traffic-level control to improve safety and performance](/projects/aiggregate/) in mixed urban traffic with connected and automated vehicles.
 
 I serve on the **Conference Editorial Board of ECC 2027** and am co-organizing an invited session on *Scalable Safety Guarantees for Multi-Agent Systems* for ECC 2027.
 
