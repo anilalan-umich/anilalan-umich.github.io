@@ -6,6 +6,42 @@ nav: true
 nav_order: 4
 ---
 
+<h2>Academic Service</h2>
+
+<table class="table table-borderless">
+  <tbody>
+    <tr>
+      <td style="width:12%; color:#888;">2026–2027</td>
+      <td><strong>Conference Editorial Board</strong>, <a href="https://ecc27.euca-ecc.org/" target="_blank">European Control Conference (ECC 2027)</a>, Brussels, Belgium</td>
+    </tr>
+    <tr>
+      <td style="color:#888;">2026–2027</td>
+      <td><strong>Invited session co-organizer</strong>, <em>Scalable Safety Guarantees for Multi-Agent Systems</em>, ECC 2027<br>
+      with Ming Li (KTH), Wei Xiao (NTU) and Zhiyong Sun (Peking University)</td>
+    </tr>
+    <tr>
+      <td style="color:#888;">2026</td>
+      <td><strong>Session co-chair</strong>, <em>Control Barrier Functions</em>, ECC 2026, Reykjavik, Iceland</td>
+    </tr>
+    <tr>
+      <td style="color:#888;">2021</td>
+      <td><strong>Session co-chair</strong>, International Symposium on Transportation Data and Modeling</td>
+    </tr>
+    <tr>
+      <td style="color:#888;">Reviewer</td>
+      <td>Automatica; IEEE Transactions on Automatic Control; IEEE Transactions on Control Systems Technology; IEEE Control Systems Letters; Journal of Dynamic Systems, Measurement and Control; Journal of Computational and Nonlinear Dynamics; Transportation Research; and others</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Conference Presentations</h2>
+
+<div class="talk-entry" style="margin-bottom: 2.5rem;">
+  <h4>European Control Conference (ECC 2026) <span style="font-weight:normal; color:#888;">(July 2026)</span></h4>
+  <p><em>Uniform Feasibility for Smoothed Backup Control Barrier Functions</em><br>
+  Reykjavik, Iceland</p>
+</div>
+
 <h2>Invited Seminars</h2>
 
 <div class="talk-entry" style="margin-bottom: 2.5rem;">

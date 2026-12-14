@@ -2,16 +2,17 @@
 layout: about
 title: about
 permalink: /
-subtitle: 'Postdoctoral Researcher · <a href="https://www.tudelft.nl/en/3me/about/departments/delft-center-for-systems-and-control">Delft Center for Systems and Control</a>, TU Delft'
+subtitle: 'Postdoctoral Researcher · <a href="https://www.tue.nl/en/research/research-groups/control-systems">Control Systems Group</a>, Eindhoven University of Technology (TU/e)'
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
   more_info: >
-    <p>Delft Center for Systems and Control</p>
-    <p>TU Delft, Building 34</p>
-    <p>Mekelweg 2, 2628 CD Delft</p>
+    <p>Control Systems Group</p>
+    <p>Department of Electrical Engineering</p>
+    <p>TU Eindhoven, Flux Building</p>
+    <p>Groene Loper 19, 5612 AP Eindhoven</p>
     <p>Netherlands</p>
 
 selected_papers: true
@@ -28,9 +29,13 @@ latest_posts:
   limit: 3
 ---
 
-I am a Postdoctoral Researcher at the Delft Center for Systems and Control (DCSC), TU Delft, working under [Prof. Bart De Schutter](https://www.tudelft.nl/staff/b.deschutter/) on the ERC Advanced Grant project [CLariNet](https://www.tudelft.nl/en/innovatie-impact/project-cases/projects-2023/clarinet).
+<!-- TODO: add link to TU/e staff profile page here once available -->
+
+I am a Postdoctoral Researcher in the [Control Systems Group](https://www.tue.nl/en/research/research-groups/control-systems), Department of Electrical Engineering, Eindhoven University of Technology (TU/e), where I am part of the [Autonomous Motion Control Lab](https://www.tue.nl/en/research/research-groups/control-systems/autonomous-motion-control-lab). Previously, I was a Postdoctoral Researcher at the Delft Center for Systems and Control (DCSC), TU Delft (2024–2026), working with [Prof. Bart De Schutter](https://www.tudelft.nl/staff/b.deschutter/) on the ERC Advanced Grant project [CLariNet](https://www.tudelft.nl/en/innovatie-impact/project-cases/projects-2023/clarinet).
 
 My research develops **provably safe controllers** for autonomous systems operating under real-world uncertainties. I specialize in **Control Barrier Functions (CBFs)**. A defining aspect of my work is experimental validation: [theoretical safety guarantees are tested in closed environment](https://youtu.be/QX1f45XKJgg?si=EN9DB9RhkdGKa8Lv), [integration with energy-optimal controllers are validated on highway](https://youtu.be/yBbQW2Bi_5g?si=dGRqKfbbaBgMCu6w) using a connected and automated heavy-duty truck in collaboration with Navistar, Inc.
+
+I serve on the **Conference Editorial Board of ECC 2027** and am co-organizing an invited session on *Scalable Safety Guarantees for Multi-Agent Systems* for ECC 2027.
 
 I received my Ph.D. in Mechanical Engineering from the University of Michigan in 2024, advised by [Prof. Gábor Orosz](https://public.websites.umich.edu/~orosz/), and was recognized with the **Prof. Pierre T. Kabamba Award** (2025), a **Rackham Predoctoral Fellowship** (2023), and the **Best Student Paper Award** by ASME (Dynamic Systems and Controls Division) at ACC 2023. I hold an M.Sc. from Bilkent University (2017) and a B.Sc. from the Middle East Technical University (2013).
 

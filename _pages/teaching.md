@@ -13,12 +13,12 @@ nav_order: 5
 <table class="table table-borderless">
   <tbody>
     <tr>
-      <td style="width:12%; color:#888;">2024–present</td>
+      <td style="width:12%; color:#888;">2024–2026</td>
       <td><strong>Nonlinear Control</strong> <span style="color:#888;">(Graduate)</span><br>
       Guest lectures, tutorials, quiz and exam preparation.</td>
     </tr>
     <tr>
-      <td style="color:#888;">2024–present</td>
+      <td style="color:#888;">2024–2026</td>
       <td><strong>Robust Control</strong> <span style="color:#888;">(Graduate)</span><br>
       Guided project-based learning, report evaluation.</td>
     </tr>
@@ -81,7 +81,12 @@ nav_order: 5
 <table class="table table-borderless">
   <tbody>
     <tr>
-      <td style="width:12%; color:#888;">2026</td>
+      <td style="width:12%; color:#888;">2026–present</td>
+      <td><strong>Manos Alatserakis</strong>, TU Eindhoven<br>
+      Topic: TBD <em>[TU/e Master Thesis]</em></td>
+    </tr>
+    <tr>
+      <td style="color:#888;">2026</td>
       <td><strong>Betul Sapli</strong>, TU Delft<br>
       Model Predictive Control for vehicle platoons resilient to imperfect communication networks <em>[TU Delft Master Thesis]</em></td>
     </tr>
