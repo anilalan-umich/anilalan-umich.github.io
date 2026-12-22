@@ -14,6 +14,7 @@ profile:
     <p>TU Eindhoven, Flux Building</p>
     <p>Groene Loper 19, 5612 AP Eindhoven</p>
     <p>Netherlands</p>
+    <p><a href="https://www.tue.nl/en/research/researchers/anil-alan">TU/e staff profile</a></p>
 
 selected_papers: true
 social: true
@@ -29,11 +30,9 @@ latest_posts:
   limit: 3
 ---
 
-<!-- TODO: add link to TU/e staff profile page here once available -->
-
 I am a Postdoctoral Researcher in the [Control Systems Group](https://www.tue.nl/en/research/research-groups/control-systems), Department of Electrical Engineering, Eindhoven University of Technology (TU/e), where I am part of the [Autonomous Motion Control Lab](https://www.tue.nl/en/research/research-groups/control-systems/autonomous-motion-control-lab). I work on the Horizon Europe project [AIGGREGATE](https://aiggregate.eu/) (AI for Collective and Resilient Automated Driving), where I develop [traffic-level control to improve safety and performance](/projects/aiggregate/) in mixed urban traffic with connected and automated vehicles. Previously, I was a Postdoctoral Researcher at the Delft Center for Systems and Control (DCSC), TU Delft (2024–2026), working with [Prof. Bart De Schutter](https://www.tudelft.nl/staff/b.deschutter/) on the ERC Advanced Grant project [CLariNet](https://www.tudelft.nl/en/innovatie-impact/project-cases/projects-2023/clarinet).
 
-My research interest lies in **safety-critical control from micro-scale safety to macro-scale safety**. In particular, I am interested in **scalable control of large populations of interacting agents** towards the satisfaction of macro-level specifications. The go-to application for my research is connected autonomous road vehicles, where my methods cover from truck-level safety-filter applications to traffic-level control macro-specification guarantees.
+My research is on **safety-critical control across scales**, from single dynamical systems to large populations of interacting agents. During my Ph.D. and my postdoc at TU Delft, I developed safety filters with formal guarantees for individual systems, with a focus on robustness to real-world uncertainty. My current work builds on this foundation and asks: how can a central controller make a large population meet specifications on its aggregate density, while every agent remains provably safe? To address this question, I use **mean-field control** to design safety filters that act on the population's density rather than on each agent, which lets them scale to large populations. The main application of my methods is connected and automated road vehicles, from safety filters for heavy-duty trucks, validated in highway experiments, to density-level control of mixed urban traffic.
 
 I serve on the **Conference Editorial Board of ECC 2027** and am co-organizing an invited session on *Scalable Safety Guarantees for Multi-Agent Systems* for ECC 2027.
 
